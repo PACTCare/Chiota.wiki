@@ -18,7 +18,7 @@ var ntru = new NtruKex();
       var backToBytes = trytes.ToBytes();
       var decrypted = ntru.Decrypt(keyPair, backToBytes);
 ```
-Beware, that your message can only contain 105 characters since this will result in 1022 bytes. The next 105 characters will result in an additional 1022 bytes and therefore will be to long for one IOTA message. 
+Beware, that your message can only contain 105 characters since this will result in 1022 bytes. The next 105 characters will result in an additional 1022 bytes and therefore will be too long for one IOTA message (of course you could bundle multiple IOTA transactions to send out longer text). 
 For a key exchange, you can store a public key on an address and then share the address of the public key. In Chiota not only the public key is stored on this address but also the request address to contact a user. This way you don’t have to use this address for the key exchange. 
 
 See https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/ViewModels/SetupViewModel.cs
