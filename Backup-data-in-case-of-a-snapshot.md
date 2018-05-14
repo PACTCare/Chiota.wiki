@@ -6,8 +6,10 @@ Currently Chiota stores all messages by a user local on the user’s device insi
 
 # Azure table storage
 
-Furthermore, the messages can be backed up in an Azure table storage. At the moment, this feature isn’t activated in Chiota, since for chatting it’s probably not required to have forever access to his own messages. However, the code is completely integrated into Chiota and is working, see
+Furthermore, the messages can be backed up in an Azure table storage. At the moment, this feature isn’t activated in Chiota, since for chatting it’s probably not required to have forever access to his own messages. However, the code is completely integrated into Chiota and is working, see 
 
 https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/Services/TableStorage.cs
+
+To activate it you simply need to enter your own table storage connection string and uncomment everything related to table storage in the [TangleMessenger class](https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/IOTAServices/TangleMessenger.cs).
 
 If you want to set up a table storage for your own application you can find more about it [here]( https://docs.microsoft.com/en-us/azure/cosmos-db/table-storage-how-to-use-dotnet).
