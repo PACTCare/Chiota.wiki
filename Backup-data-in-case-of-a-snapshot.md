@@ -10,6 +10,6 @@ Furthermore, the messages can be backed up in an Azure table storage. At the mom
 
 https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/Services/TableStorage.cs
 
-To activate it you simply need to enter your own table storage connection string and uncomment everything related to table storage in the [TangleMessenger class](https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/IOTAServices/TangleMessenger.cs).
+To activate it you simply need to enter your own table storage connection string and uncomment everything related to table storage in the [TangleMessenger class](https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/IOTAServices/TangleMessenger.cs). However, it leads to a central point of control for old messages, which I currently don’t like about it. 
 
 If you want to set up a table storage for your own application you can find more about it [here]( https://docs.microsoft.com/en-us/azure/cosmos-db/table-storage-how-to-use-dotnet).
