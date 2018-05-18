@@ -10,8 +10,8 @@ Now you should be able to use the following code to encrypt and decrypt your MAM
 ```
 var ntru = new NtruKex();
       var keyPair = ntru.CreateAsymmetricKeyPair(
-"DXYBJNYNSPCEYDGMAJURRHRAOEVCFMGCSWQNOWTUUOKMQALYGBCSJSXPDYVJTJYRILOIQLFCAWQVCSXYK",
-"VSBOEHXEBBNWHDSHTVSIEMCYMYMIIGE9ABDSCYAGURUBLCMUOCV9NFJWV9HWPIEGXIUFHWMGIBFYBQYEA");
+"For example a string based on your seed",
+"For example a string based on an address");
       var encrypted = ntru.Encrypt(keyPair.PublicKey, "Channel Key");
       var trytes = encrypted.ToTrytes();
       // send trytes to other user
