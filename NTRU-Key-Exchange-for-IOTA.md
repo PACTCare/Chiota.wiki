@@ -1,7 +1,7 @@
 ## Why NTRU?
 If you want to use the MAM Layer of IOTA you first need to exchange the channel keys in a quantum secure way. The most secure, but not very user-friendly way to do this is to exchange the keys in person. Another way is to use one of the available post-quantum key exchanges. Since RLWE has some problems if you keep reusing the same keys (https://eprint.iacr.org/2016/085.pdf), I decided to use NTRU for this, since it’s now also patent free (except U.S. patent 7,308,097 for signing messages). 
 ## How to use the NTRU Key Exchange in C#?
-Since there is currently no NTRU NuGet package available, you first need to download [NTRU-NET by Steppenwolfe65](https://github.com/Steppenwolfe65/NTRU-NET). You can now add this code as an existing project to your code (Visual Studio: right click on you your solution Add => Existing Project).  
+Since there is currently no NTRU NuGet package available, you first need to download [CEX-NET by Steppenwolfe65](https://github.com/Steppenwolfe65/CEX-NET). You can now add this code as an existing project to your code (Visual Studio: right click on you your solution Add => Existing Project).  
 Once you have added the project to your solution, you can add the following class to your solution:
 
 https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/Services/NTRUKex.cs
