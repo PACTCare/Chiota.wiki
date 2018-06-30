@@ -4,7 +4,7 @@ The next chat address is partly generated based on the decrypted messages. There
 
 Furthermore, switching address helps a lot to improve the long-time performance, since you need to load only 10 messages at once instead of all messages stored on one address.  
 
-You can find the code which switches address automatically [here](https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/ViewModels/ChatViewModel.cs#L202-L220)
+You can find the code which switches address automatically [here](https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/ViewModels/ChatViewModel.cs#L177-L197)
 The next address is generated based on three parts:
 1. Basically, a tryte string number which gets incremented 
 2. Letters, which are taken from three decrypted messages on this address
