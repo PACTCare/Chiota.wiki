@@ -3,7 +3,7 @@ You can now integrate your own Microsoft Bot Framework Chatbot into Chiota. Ther
 
 Once you have created your direct line API 3.0, you can replace the following code: 
 
-https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/ViewModels/ContactViewModel.cs#L35-L43
+https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/Chatbot/BotList.cs
 
 And that’s it! 
 
