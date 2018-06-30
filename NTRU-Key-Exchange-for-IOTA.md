@@ -27,6 +27,6 @@ See https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/ViewModels/SetupVie
 Anyone with access to this address can now send you a decrypted message to the request address, which only you can read. 
 To make sure you have the correct public key, in Chiota only one key is allowed per address. The app will automatically generate a new public key address combination if it finds more than one valid key on an address. 
 
-See https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/IOTAServices/UserDataOnTangle.cs
+See https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/Services/Iota/UserDataOnTangle.cs#L24-L60
 
 **If you notice any security flaws with the current implementation, please open a GitHub issue.**
