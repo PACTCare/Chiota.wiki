@@ -8,18 +8,20 @@ https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/Services/NTRUKex.cs
 
 Now you should be able to use the following code to encrypt and decrypt your MAM channel keys or something else:
 ```
-var ntru = new NtruKex();
+var ntru = new NtruKex(keyExchangeParameters: true);
+var testBytes = Encoding.UTF8.GetBytes("This could be a MAM channel key.");
 var keyPair = ntru.CreateAsymmetricKeyPair(
-               "For example a string based on a seed",
-               "For example a string based on an address");
-var encrypted = ntru.Encrypt(keyPair.PublicKey, "Channel Key");
+        "For example a string based on a seed",
+        "For example a string based on an address");
+var encrypted = ntru.Encrypt(keyPair.PublicKey, testBytes);
 var trytes = encrypted.ToTrytes();
 
 // send trytes to other user
 var backToBytes = trytes.ToBytes();
-var decrypted = ntru.Decrypt(keyPair, backToBytes);
+var decryptedBytes = ntru.Decrypt(keyPair, backToBytes);
+var stringDecrypted = Encoding.UTF8.GetString(decryptedBytes);
 ```
-Beware, that your message can only contain 105 characters since this will result in 1022 bytes. The next 105 characters will result in an additional 1022 bytes and therefore will be too long for one IOTA message (of course you could bundle multiple IOTA transactions to send out longer texts). 
+Beware, that your message can only contain 105 characters (with the key exchange parameters) since this will result in 1022 bytes. The next 105 characters will result in an additional 1022 bytes and therefore will be too long for one IOTA message (of course you could bundle multiple IOTA transactions to send out longer texts). 
 For a key exchange, you can store a public key on an address and then share the address of the public key. In Chiota not only the public key is stored on this address but also the request address to contact a user. This way you don’t have to use this address for the key exchange. 
 
 See https://github.com/Noc2/Chiota/blob/master/Chiota/Chiota/ViewModels/SetupViewModel.cs
